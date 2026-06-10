@@ -1,0 +1,42 @@
+@page {
+	header: page-header;
+	footer: page-footer;
+}
+
+.print-box {
+  // margin: auto;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: sans-serif;
+  color: #555;
+
+  table {
+    width: 100%;
+    line-height: inherit;
+    text-align: left;
+    // border: 1px solid #D9D9D9;
+    border-spacing: 0;
+
+    td, th {
+      padding: 10px;
+      vertical-align: top;
+      border: 1px solid #D9D9D9;
+    }
+
+    th {
+      background-color: #D9D9D9;
+      text-align: center;
+    }
+
+  }
+
+  .text-center{
+    text-align: center;
+  }
+
+  .hidden{
+    display: none;
+  }
+
+}
+

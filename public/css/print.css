@@ -1,0 +1,31 @@
+@page {
+  header: page-header;
+  footer: page-footer;
+}
+.print-box {
+  font-size: 16px;
+  line-height: 24px;
+  font-family: sans-serif;
+  color: #555;
+}
+.print-box table {
+  width: 100%;
+  line-height: inherit;
+  text-align: left;
+  border-spacing: 0;
+}
+.print-box table td, .print-box table th {
+  padding: 10px;
+  vertical-align: top;
+  border: 1px solid #D9D9D9;
+}
+.print-box table th {
+  background-color: #D9D9D9;
+  text-align: center;
+}
+.print-box .text-center {
+  text-align: center;
+}
+.print-box .hidden {
+  display: none;
+}
